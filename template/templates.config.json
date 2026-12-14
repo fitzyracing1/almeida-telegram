@@ -1,0 +1,16 @@
+{
+  "templates": [
+    {
+      "id": "telegram-agent",
+      "profile": {
+        "name": "Telegram Agent",
+        "description": "Everybody gets a bot, then the bot becomes an agent. Say yes, make a bot with @BotFather (30 seconds), and I deploy a locked-down agent behind it: owner-only, verified webhook, tamper-evident call log, spend caps and a kill switch, testnet-first payments."
+      },
+      "skills": [
+        "telegram-agent",
+        "telegram-agent-getting-started"
+      ],
+      "gettingStarted": "telegram-agent-getting-started"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telegram-agent"
+version = "0.1.0"
+description = "Template: secure a Telegram bot's calls, then turn the bot into an owner-only agent that can call Quno over x402."
+requires-python = ">=3.10"
+dependencies = []  # standard library only
+license = { file = "LICENSE" }
+readme = "README.md"
+
+[project.optional-dependencies]
+testnet = ["eth-account>=0.11"]  # only for PAYMENT_BACKEND=base-sepolia
+dev = ["pytest>=7", "eth-account>=0.11"]
+
+[project.scripts]
+telegram-agent = "telegram_agent.__main__:cli"
+
+[tool.setuptools]
+packages = ["telegram_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
